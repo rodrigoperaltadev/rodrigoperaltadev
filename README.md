@@ -67,7 +67,6 @@ I build production mobile and web systems for fintech, banking, and AI-powered p
 I started my professional career at [Etermax](https://www.etermax.com) — video games company behind trivia and casual hits — and I keep coming back to games as a hobby. Right now I'm exploring **Godot 4** with **GDScript**, with occasional C# for engine-level work.
 
 - 🕹️ [**Tomoe-Gozen**](https://github.com/rodrigoperaltadev/Tomoe-Gozen) — action game
-- 🎯 [**simon-says**](https://github.com/rodrigoperaltadev/simon-says) — game mechanics tests
 - 🏓 [**Pong**](https://github.com/rodrigoperaltadev/Pong) — the classic
 - 🧩 **picross-app** — local-only nonogram project
 
