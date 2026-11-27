@@ -6,7 +6,7 @@
 
 I build production mobile and web systems for fintech, banking, and AI-powered products — and I make video games on the side.
 
-🌐 **[rodrigoperalta.ar](https://rodrigoperalta.ar)** · 💼 **[LinkedIn](https://www.linkedin.com/in/rodrigoperaltadev)**
+🌐 **[rodrigoperalta.ar](https://rodrigoperalta.ar)** · 💼 **[LinkedIn](https://www.linkedin.com/in/rodrigo-alexis-peralta/)**
 
 </div>
 
@@ -14,9 +14,9 @@ I build production mobile and web systems for fintech, banking, and AI-powered p
 
 ## 🔭 Currently working on
 
-- 📁 **Public release of my [portfolio](https://rodrigoperalta.ar)** — Next.js 15 + View Transitions + brutalist dark/light theme
-- 🤖 **RAG starter kit** — FastAPI + ChromaDB + Mistral AI (open-sourcing the work I did for NAVANTIA)
-- 📐 **RN boilerplate** — Feature-Based architecture + Clean Architecture + MVVM
+- 📝 **[profolio](https://github.com/rodrigoperaltadev/profolio)** — reusable, themeable git-as-CMS blog engine
+- 🧰 **AI-assisted dev tooling** — [easii-pi](https://github.com/rodrigoperaltadev/easii-pi) (stack detection for skills, MCPs and SDD) and [easii-md-preview](https://github.com/rodrigoperaltadev/easii-md-preview) (Markdown preview extension)
+- 📐 **RN boilerplate** — [easii-expo-template](https://github.com/rodrigoperaltadev/easii-expo-template): feature-based architecture, TanStack Query, Jest
 - 🎮 **Godot 4 experiments** — side projects with GDScript
 
 ## 🛠️ Tech Stack
@@ -55,7 +55,8 @@ I build production mobile and web systems for fintech, banking, and AI-powered p
 
 | Project | What it is | Stack |
 |---|---|---|
-| [easii-pi](https://github.com/rodrigoperaltadev/easii-pi) | Custom React Native testing harness for Expo | TypeScript, Expo, Jest |
+| [profolio](https://github.com/rodrigoperaltadev/profolio) | Reusable git-as-CMS blog engine — content published via commits | Next.js, TypeScript |
+| [easii-pi](https://github.com/rodrigoperaltadev/easii-pi) | Pi extension: detects your stack and suggests skills, MCPs and SDD schemas | TypeScript |
 | [me](https://github.com/rodrigoperaltadev/me) | My personal portfolio — this very site in code form | Next.js, View Transitions, Motion |
 | [postdata-fun](https://github.com/rodrigoperaltadev/postdata-fun) | Digital letters as shareable links, no backend | Next.js, shadcn/ui, Motion |
 | [number-2-words](https://github.com/rodrigoperaltadev/number-2-words) | Convert numbers into words (English / Spanish) | TypeScript |
